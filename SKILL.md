@@ -63,6 +63,13 @@ Wenn keine Quelle eine Zahl nennt, eine **begründete Annahme** aus vergleichbar
 - Zins auf Fremdkapital einer Gemeinde oder eines Kantons: ca. 1,5 % (bei Bedarf aktualisieren).
 - Nutzungsdauer: Tram und Bahn 40 Jahre, Schulhaus 50 Jahre, Netze 40 Jahre.
 
+Diese Liste deckt nur einige Projektarten ab. Bei einer anderen Art (zum Beispiel Spital, Hallenbad, Kehrichtverbrennung, Wohnsiedlung, Software) zuerst **selbst nach Erfahrungswerten suchen**, bevor du eine Annahme triffst:
+
+1. Im Dokument der Regierung und in früheren Vorlagen derselben Ebene nach Folgekosten ähnlicher Bauten suchen.
+2. Im Web nach Richtwerten suchen: Fachverbände (zum Beispiel SIA, VSE, VöV), Bundesämter, Rechnungen anderer Städte und Kantone, Hochschulstudien.
+3. Den gefundenen Wert mit Quelle in der Annahme nennen. Wenn nichts zu finden ist: einen breiten Bereich angeben und es in den offenen Fragen erwähnen.
+4. Gute neue Erfahrungswerte mit Quelle in `references/kennzahlen.md` ergänzen.
+
 ## Offene Fragen
 
 Jeden Steckbrief mit einem Kasten **«Offene Fragen zum selber Abklären»** beenden: 3–5 Fragen, die eine Stimmberechtigte selbst weiter abklären kann. Gute Fragen betreffen Risiken, Alternativen, die Nachfrage, die Folgen eines Neins und Lücken in den Quellen. Wenn möglich sagen, wo die Antwort steht.
