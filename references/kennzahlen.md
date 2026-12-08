@@ -1,17 +1,19 @@
 # Kennzahlen und Vergleichswerte
 
-Stand: 8. Dezember 2026. Vor jeder Verwendung prüfen, ob es neuere Werte gibt. Neue Vergleichswerte unten ergänzen.
+Stand: 8. Dezember 2026. Vor jeder Verwendung prüfen, ob es neuere Werte gibt. Neue Ebenen und Vergleichswerte unten ergänzen.
 
 ## Basiszahlen
+
+Bisher recherchierte Ebenen. Für jede neue Gemeinde und jeden neuen Kanton eine Zeile ergänzen (Budgetjahr und Quelle angeben).
 
 | Ebene | Aufwand pro Jahr | Investitionen pro Jahr | Einwohner | Quelle |
 |---|---|---|---|---|
 | Stadt Zürich | 11,805 Mrd. (Budget 2027) | 1,88 Mrd. (Budget 2027); Zielwert 1,5 Mrd. ab Budget 2029 | 452'421 (Ende 2025) | stadt-zuerich.ch, Medienmitteilungen Budget 2027 und Bevölkerung 2025 |
 | Kanton Zürich | gut 20 Mrd. (Budget 2027; Überschuss 207 Mio. = knapp 1 % des Aufwands) | bis 1,6 Mrd. (Budget 2027); 5,781 Mrd. bis 2030 | 1'628'081 (Ende 2025) | zh.ch, Budgetentwurf 2027 / KEF 2027–2030 |
 
-Faustregel: 100 Mio. kosten in der Stadt ca. 220 CHF pro Kopf, im Kanton ca. 60 CHF pro Kopf.
+Faustregel Zürich: 100 Mio. kosten in der Stadt ca. 220 CHF pro Kopf, im Kanton ca. 60 CHF pro Kopf. Allgemein: Betrag / Einwohner.
 
-Zusammenhang Stadt–Kanton: Stadtzürcher zahlen Gemeinde- und Staatssteuer. Finanzausgleich 2025: Die Stadt zahlte netto 119,4 Mio. an den Kanton (nach Zentrumslastenausgleich).
+Zusammenhang Stadt–Kanton Zürich: Stadtzürcher zahlen Gemeinde- und Staatssteuer. Finanzausgleich 2025: Die Stadt zahlte netto 119,4 Mio. an den Kanton (nach Zentrumslastenausgleich). Für andere Kantone den innerkantonalen Finanzausgleich bei Bedarf nachschlagen.
 
 ## Tram und Stadtbahn (Baukosten)
 
